@@ -1,0 +1,13 @@
+local args = {
+	"UserRewardDistance",
+	{
+		Wave = 1,
+		Experience = 0,
+		AddMoney = 19099999999995555,
+		Victory = false,
+		SceneId = 0,
+		GameOver = true,
+		Distance = 38
+	}
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("User"):FireServer(unpack(args))
